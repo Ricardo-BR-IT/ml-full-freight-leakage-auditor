@@ -1,0 +1,31 @@
+{
+  "slug": "ml-full-freight-leakage-auditor",
+  "name": "ML-Full-Freight-Leakage-Auditor",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • FinOps & Logistics Reconciliation",
+  "pitch_summary": "Automatically reconciles Mercado Envios Full/Flex freight deductions against actual order weights and dimensions to identify and recover overcharged shipping fees. Prevents margin erosion by flagging discrepancies between calculated shipping costs and actual platform deductions in real-time.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "audit_shipping_deductions",
+    "reconcile_freight_variance",
+    "generate_reimbursement_report"
+  ],
+  "sample_payload": {
+    "order_id": "MLB-987654321",
+    "actual_weight_kg": 1.2,
+    "declared_dimensions_cm": {
+      "h": 10,
+      "w": 15,
+      "l": 20
+    },
+    "platform_shipping_fee": 24.5,
+    "expected_shipping_fee": 18.2,
+    "is_full_fulfillment": true,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "read",
+    "write"
+  ],
+  "payment_url": "https://buy.stripe.com/dRm9AV9kd3lU0hKawj9N00O"
+}
